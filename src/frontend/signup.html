@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>建立帳號</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+HK:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/global.css" />
+    <link rel="stylesheet" href="./css/component.css" />
+    <link rel="stylesheet" href="./css/auth.css" />
+  </head>
+  <body>
+    <nav class="nav">
+      <a href="./home.html" aria-label="Bite and Go">
+        <svg class="icon-logo"><use href="./icons.svg#icon-logo"></use></svg>
+      </a>
+      <div class="nav-actions">
+        <a class="icon" href="./cart.html" aria-label="購物車">
+          <svg class="icon-md"><use href="./icons.svg#icon-cart"></use></svg>
+        </a>
+        <a class="icon" href="./signin.html" aria-label="帳戶">
+          <svg class="icon-md"><use href="./icons.svg#icon-user"></use></svg>
+        </a>
+      </div>
+    </nav>
+
+    <main class="auth-main">
+      <form class="auth-form" id="signup-form" novalidate>
+        <div class="column gap-32">
+          <div class="heading">
+            <h1>建立帳號</h1>
+            <p>1 分鐘完成登記，預訂午餐更快捷方便</p>
+          </div>
+
+          <div class="column gap-24">
+            <div class="column gap-4">
+              <label for="phone">電話</label>
+              <div class="input-grp">
+                <svg class="icon-md"><use href="./icons.svg#icon-phone"></use></svg>
+                <span class="divider"></span>
+                <input
+                  id="phone"
+                  name="phone"
+                  type="tel"
+                  inputmode="numeric"
+                  maxlength="8"
+                  autocomplete="username"
+                  placeholder="輸入手機號碼"
+                />
+              </div>
+            </div>
+
+            <div class="column gap-4">
+              <label for="password">密碼</label>
+              <div class="input-grp">
+                <svg class="icon-md"><use href="./icons.svg#icon-password"></use></svg>
+                <span class="divider"></span>
+                <input
+                  id="password"
+                  name="password"
+                  type="password"
+                  autocomplete="new-password"
+                  placeholder="輸入 8 位或以上密碼"
+                />
+              </div>
+            </div>
+
+            <div class="column gap-4">
+              <label for="confirm">確認密碼</label>
+              <div class="input-grp">
+                <svg class="icon-md"><use href="./icons.svg#icon-password"></use></svg>
+                <span class="divider"></span>
+                <input
+                  id="confirm"
+                  name="confirm"
+                  type="password"
+                  autocomplete="new-password"
+                  placeholder="再次輸入密碼"
+                />
+              </div>
+            </div>
+
+            <div class="alert-box row gap-4" id="alert-box" hidden>
+              <svg class="icon-sm"><use href="./icons.svg#icon-warn"></use></svg>
+              <p id="alert"></p>
+            </div>
+          </div>
+
+          <button type="submit" id="submit-btn" disabled>建立帳戶</button>
+        </div>
+      </form>
+    </main>
+
+    <p class="auth-footer">
+      已有帳號？<a class="text-link" href="./signin.html">返回登入</a>
+    </p>
+
+    <script src="./js/api.js"></script>
+    <script src="./js/signup.js"></script>
+  </body>
+</html>

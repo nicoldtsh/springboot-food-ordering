@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>確認訂單</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/global.css" />
+    <link rel="stylesheet" href="./css/component.css" />
+    <link rel="stylesheet" href="./css/menu.css" />
+  </head>
+  <body>
+    <header class="page-top">
+      <a class="back-square" href="./orderpickupmethod.html" aria-label="返回取餐方式">
+        <svg class="icon-20"><use href="./icons.svg#icon-back-lg"></use></svg>
+      </a>
+    </header>
+    <main class="payment-page">
+      <h1>確認訂單</h1>
+      <section class="pay-section">
+        <h2>訂單內容</h2>
+        <div class="pay-card">
+          <div class="pay-row muted"><span>小計</span><span id="subtotal">$0</span></div>
+          <hr />
+          <div class="pay-row total"><span>總計</span><span id="total">$0</span></div>
+        </div>
+      </section>
+      <section class="pay-card wallet-card" id="wallet-card">
+        <div class="pay-row balance-row"><span>錢包餘額</span><span id="balance">$0</span></div>
+      </section>
+      <section class="topup-box" id="topup-box" hidden>
+        <p class="pay-warning"><svg class="icon-20"><use href="./icons.svg#icon-warn-lg"></use></svg>餘額不足，請先增值</p>
+        <div class="pay-card">
+          <div class="pay-row balance-row short"><span>錢包餘額</span><span id="short-balance">$0</span></div>
+          <hr />
+          <p class="topup-label">增值金額 (港幣)</p>
+          <div class="input-grp">
+            <svg class="icon-md"><use href="./icons.svg#icon-wallet-input"></use></svg>
+            <span class="divider"></span>
+            <input id="topup-amount" type="number" min="1" step="1" placeholder="增值金額 (港幣)" />
+          </div>
+          <div class="chip" id="amount-chips">
+            <button class="item" type="button" data-amount="300">300</button>
+            <button class="item" type="button" data-amount="500">500</button>
+            <button class="item" type="button" data-amount="1000">1000</button>
+          </div>
+        </div>
+      </section>
+      <p class="alert-box" id="msg" hidden></p>
+    </main>
+    <div class="bottom-bar">
+      <button class="bottom-btn bottom-btn-split" id="pay-btn" type="button">
+        <svg class="icon-32"><use href="./icons.svg#icon-cart-lg"></use></svg>
+        <span class="bottom-label">立刻付款<svg class="icon-24"><use href="./icons.svg#icon-arrow-circle"></use></svg></span>
+      </button>
+      <button class="bottom-btn bottom-btn-split" id="topup-btn" type="button" hidden disabled>
+        <svg class="icon-32"><use href="./icons.svg#icon-cart-lg"></use></svg>
+        <span class="bottom-label">增值錢包<svg class="icon-24"><use href="./icons.svg#icon-arrow-circle"></use></svg></span>
+      </button>
+    </div>
+    <script src="./js/api.js"></script>
+    <script src="./js/payment.js"></script>
+  </body>
+</html>

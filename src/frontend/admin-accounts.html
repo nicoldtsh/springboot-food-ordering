@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>帳號管理</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/global.css" />
+    <link rel="stylesheet" href="./css/component.css" />
+    <link rel="stylesheet" href="./css/menu.css" />
+  </head>
+  <body>
+    <nav class="nav">
+      <span class="logo" aria-label="Bite and Go">
+        <svg class="icon-logo"><use href="./icons.svg#icon-logo"></use></svg>
+      </span>
+      <div class="nav-actions">
+        <div class="account-menu">
+          <button class="icon-button" id="menu-toggle" type="button" aria-label="選單">
+            <svg class="icon-md"><use href="./icons.svg#icon-menu"></use></svg>
+          </button>
+          <div class="account-panel" id="account-panel" hidden>
+            <a href="./admin-accounts.html"><svg class="icon-xs"><use href="./icons.svg#icon-user"></use></svg>帳號管理</a>
+            <a href="./admin-menu.html"><svg class="icon-xs"><use href="./icons.svg#icon-doc"></use></svg>餐牌管理</a>
+            <hr />
+            <button id="logout-btn" type="button"><svg class="icon-xs"><use href="./icons.svg#icon-logout"></use></svg>登出</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main class="admin-page">
+      <div class="menu-heading">
+        <h1>帳號管理</h1>
+        <p class="menu-status" id="meta">載入中...</p>
+      </div>
+      <div class="account-list" id="list"></div>
+      <p class="alert-box" id="msg" hidden></p>
+    </main>
+    <script src="./js/api.js"></script>
+    <script src="./js/admin-accounts.js"></script>
+  </body>
+</html>

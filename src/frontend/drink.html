@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>選擇飲品</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/global.css" />
+    <link rel="stylesheet" href="./css/component.css" />
+    <link rel="stylesheet" href="./css/menu.css" />
+  </head>
+  <body>
+    <header class="page-top">
+      <a class="back-square" href="./menu.html" aria-label="返回菜單">
+        <svg class="icon-20"><use href="./icons.svg#icon-back-lg"></use></svg>
+      </a>
+    </header>
+    <main class="drink-page">
+      <article class="row dish selected-dish" id="selected-dish"></article>
+      <hr class="page-divider" />
+      <div class="drink-head">
+        <h2>選擇飲品</h2>
+        <div class="temp-toggle" role="tablist">
+          <button type="button" id="hot-btn" class="is-active" role="tab">
+            <svg class="icon-20"><use href="./icons.svg#icon-flame"></use></svg>
+            熱飲
+          </button>
+          <button type="button" id="cold-btn" role="tab">
+            <svg class="icon-20"><use href="./icons.svg#icon-cold-drop"></use></svg>
+            冷飲
+          </button>
+        </div>
+      </div>
+      <div class="column gap-8" id="drinks"></div>
+      <p class="alert-box" id="msg" hidden></p>
+    </main>
+    <div class="bottom-bar">
+      <button class="bottom-btn" id="add-cart" type="button" disabled>加入購物車</button>
+    </div>
+    <script src="./js/api.js"></script>
+    <script src="./js/drink.js"></script>
+  </body>
+</html>

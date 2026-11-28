@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>我的錢包</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/global.css" />
+    <link rel="stylesheet" href="./css/component.css" />
+    <link rel="stylesheet" href="./css/menu.css" />
+  </head>
+  <body>
+    <nav class="nav">
+      <a href="./menu.html" aria-label="Bite and Go">
+        <svg class="icon-logo"><use href="./icons.svg#icon-logo"></use></svg>
+      </a>
+      <div class="nav-actions">
+        <a class="icon" href="./cart.html" aria-label="購物車">
+          <svg class="icon-md"><use href="./icons.svg#icon-cart"></use></svg>
+        </a>
+        <div class="account-menu">
+          <button class="icon-button" id="menu-toggle" type="button" aria-label="選單">
+            <svg class="icon-md"><use href="./icons.svg#icon-menu"></use></svg>
+          </button>
+          <div class="account-panel" id="account-panel" hidden>
+            <a href="./transaction.html"><svg class="icon-xs"><use href="./icons.svg#icon-history"></use></svg>交易記錄</a>
+            <a href="./wallet.html"><svg class="icon-xs"><use href="./icons.svg#icon-wallet"></use></svg>我的錢包</a>
+            <hr />
+            <button id="logout-btn" type="button"><svg class="icon-xs"><use href="./icons.svg#icon-logout"></use></svg>登出</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main class="wallet-page">
+      <h1>我的錢包</h1>
+      <div class="wallet-stack">
+        <div class="balance-card">
+          <span>錢包餘額</span>
+          <p><span>$</span><span id="balance">0</span></p>
+        </div>
+        <div class="pay-card">
+          <p class="topup-label">增值金額 (港幣)</p>
+          <div class="input-grp">
+            <svg class="icon-md"><use href="./icons.svg#icon-wallet-input"></use></svg>
+            <span class="divider"></span>
+            <input id="topup-amount" type="number" min="1" step="1" placeholder="增值金額 (港幣)" />
+          </div>
+          <div class="chip" id="amount-chips">
+            <button class="item" type="button" data-amount="300">300</button>
+            <button class="item" type="button" data-amount="500">500</button>
+            <button class="item" type="button" data-amount="1000">1000</button>
+          </div>
+        </div>
+      </div>
+      <button class="bottom-btn" id="topup-btn" type="button" disabled>增值錢包</button>
+      <p class="alert-box" id="msg" hidden></p>
+    </main>
+    <script src="./js/api.js"></script>
+    <script src="./js/wallet.js"></script>
+  </body>
+</html>
