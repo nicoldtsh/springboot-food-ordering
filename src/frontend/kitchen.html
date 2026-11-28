@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>廚房看板</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/global.css" />
+    <link rel="stylesheet" href="./css/component.css" />
+    <link rel="stylesheet" href="./css/menu.css" />
+  </head>
+  <body>
+    <nav class="nav">
+      <span class="logo" aria-label="Bite and Go">
+        <svg class="icon-logo"><use href="./icons.svg#icon-logo"></use></svg>
+      </span>
+      <div class="nav-actions">
+        <div class="account-menu">
+          <button class="icon-button" id="menu-toggle" type="button" aria-label="選單">
+            <svg class="icon-md"><use href="./icons.svg#icon-menu"></use></svg>
+          </button>
+          <div class="account-panel" id="account-panel" hidden>
+            <button id="logout-btn" type="button"><svg class="icon-xs"><use href="./icons.svg#icon-logout"></use></svg>登出</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main class="kitchen-page">
+      <h1>廚房看板</h1>
+      <div class="kitchen-tabs" id="kitchen-tabs">
+        <button class="is-selected" type="button" data-filter="ALL">全部</button>
+        <button type="button" data-filter="PENDING">待處理</button>
+        <button type="button" data-filter="PREPARING">準備中</button>
+      </div>
+      <div class="kitchen-list" id="list"></div>
+      <p class="alert-box" id="msg" hidden></p>
+    </main>
+    <script src="./js/api.js"></script>
+    <script src="./js/kitchen.js"></script>
+  </body>
+</html>

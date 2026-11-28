@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>交易記錄</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/global.css" />
+    <link rel="stylesheet" href="./css/component.css" />
+    <link rel="stylesheet" href="./css/menu.css" />
+  </head>
+  <body>
+    <nav class="nav">
+      <a href="./menu.html" aria-label="Bite and Go">
+        <svg class="icon-logo"><use href="./icons.svg#icon-logo"></use></svg>
+      </a>
+      <div class="nav-actions">
+        <a class="icon" href="./cart.html" aria-label="購物車">
+          <svg class="icon-md"><use href="./icons.svg#icon-cart"></use></svg>
+        </a>
+        <div class="account-menu">
+          <button class="icon-button" id="menu-toggle" type="button" aria-label="選單">
+            <svg class="icon-md"><use href="./icons.svg#icon-menu"></use></svg>
+          </button>
+          <div class="account-panel" id="account-panel" hidden>
+            <a href="./transaction.html"><svg class="icon-xs"><use href="./icons.svg#icon-history"></use></svg>交易記錄</a>
+            <a href="./wallet.html"><svg class="icon-xs"><use href="./icons.svg#icon-wallet"></use></svg>我的錢包</a>
+            <hr />
+            <button id="logout-btn" type="button"><svg class="icon-xs"><use href="./icons.svg#icon-logout"></use></svg>登出</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main class="tx-page">
+      <h1>交易記錄</h1>
+      <div class="tx-list" id="tx-list"></div>
+      <p class="alert-box" id="msg" hidden></p>
+    </main>
+    <script src="./js/api.js"></script>
+    <script src="./js/transaction.js"></script>
+  </body>
+</html>

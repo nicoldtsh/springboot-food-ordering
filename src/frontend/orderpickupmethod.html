@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>選擇取餐方式</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/global.css" />
+    <link rel="stylesheet" href="./css/component.css" />
+    <link rel="stylesheet" href="./css/menu.css" />
+  </head>
+  <body>
+    <header class="page-top">
+      <a class="back-square" href="./cart.html" aria-label="返回購物車">
+        <svg class="icon-20"><use href="./icons.svg#icon-back-lg"></use></svg>
+      </a>
+    </header>
+    <main class="pickup-page">
+      <h1>選擇取餐方式</h1>
+      <div class="pickup-list" id="pickup-options">
+        <button class="pickup-card is-selected" type="button" data-pickup="TAKEAWAY">
+          <span>外賣</span>
+          <svg class="takeaway-icon" viewBox="0 0 100 80"><use href="./icons.svg#icon-takeaway"></use></svg>
+        </button>
+        <button class="pickup-card" type="button" data-pickup="DINE_IN">
+          <span>堂食</span>
+          <svg class="dinein-icon" viewBox="0 0 114 72"><use href="./icons.svg#icon-dinein"></use></svg>
+        </button>
+      </div>
+      <p class="alert-box" id="msg" hidden></p>
+    </main>
+    <div class="bottom-bar">
+      <button class="bottom-btn bottom-btn-split" id="place-order" type="button">
+        <svg class="icon-32"><use href="./icons.svg#icon-cart-lg"></use></svg>
+        <span class="bottom-label">落單<svg class="icon-24"><use href="./icons.svg#icon-arrow-circle"></use></svg></span>
+      </button>
+    </div>
+    <script src="./js/api.js"></script>
+    <script src="./js/orderpickupmethod.js"></script>
+  </body>
+</html>

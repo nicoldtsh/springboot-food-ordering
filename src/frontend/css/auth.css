@@ -1,0 +1,42 @@
+.auth-main {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-top: 64px;
+  margin-inline: auto;
+  flex: 1;
+}
+
+.auth-form,
+.auth-form .column {
+  width: 100%;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.auth-footer {
+  width: 100%;
+  margin-top: 32px;
+  margin-inline: auto;
+  text-align: center;
+  font-weight: 500;
+  color: var(--color-muted);
+}
+
+@media (min-width: 768px) {
+  .nav,
+  .auth-main,
+  .auth-footer {
+    max-width: var(--form-max-width);
+  }
+}
+
+@media (max-width: 767px) {
+  .auth-main {
+    margin-top: 40px;
+  }
+}

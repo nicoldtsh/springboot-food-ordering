@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>今日菜單</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;900&family=Noto+Sans+HK:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/global.css" />
+    <link rel="stylesheet" href="./css/component.css" />
+    <link rel="stylesheet" href="./css/menu.css" />
+  </head>
+  <body>
+    <nav class="nav">
+      <a href="./menu.html" aria-label="Bite and Go">
+        <svg class="icon-logo"><use href="./icons.svg#icon-logo"></use></svg>
+      </a>
+      <div class="nav-actions">
+        <a class="icon" href="./cart.html" aria-label="購物車">
+          <svg class="icon-md"><use href="./icons.svg#icon-cart"></use></svg>
+        </a>
+        <div class="account-menu">
+          <button class="icon-button" id="menu-toggle" type="button" aria-label="選單">
+            <svg class="icon-md"><use href="./icons.svg#icon-menu"></use></svg>
+          </button>
+          <div class="account-panel" id="account-panel" hidden>
+            <a href="./transaction.html"><svg class="icon-xs"><use href="./icons.svg#icon-history"></use></svg>交易記錄</a>
+            <a href="./wallet.html"><svg class="icon-xs"><use href="./icons.svg#icon-wallet"></use></svg>我的錢包</a>
+            <hr />
+            <button id="logout-btn" type="button"><svg class="icon-xs"><use href="./icons.svg#icon-logout"></use></svg>登出</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main class="menu-main">
+      <div class="column">
+        <div class="heading menu-heading">
+          <h1>午安!</h1>
+          <p class="menu-status"><span id="status-label">載入中...</span><span id="last-order"></span></p>
+        </div>
+        <section class="active-order" id="active-order" hidden>
+          <div class="active-order-head">
+            <h2>你的訂單</h2>
+            <a class="text-link" id="order-detail" href="./transaction.html">訂單詳情</a>
+          </div>
+          <div class="pay-card">
+            <div class="pay-row"><span>取餐號碼</span><span class="pickup-no" id="active-no">#0000</span></div>
+            <hr />
+            <div class="pay-row"><span>訂單狀態</span><span id="active-status">準備中</span></div>
+          </div>
+        </section>
+        <hr class="menu-divider" id="order-divider" hidden />
+        <div class="column gap-8" id="dishes"></div>
+      </div>
+    </main>
+    <div class="bottom-bar" id="cart-bar" hidden>
+      <a class="bottom-btn bottom-btn-split" href="./cart.html">
+        <svg class="icon-32"><use href="./icons.svg#icon-cart-lg"></use></svg>
+        <span class="bottom-label">檢看購物車<svg class="icon-24"><use href="./icons.svg#icon-arrow-circle"></use></svg></span>
+      </a>
+    </div>
+    <script src="./js/api.js"></script>
+    <script src="./js/menu.js"></script>
+  </body>
+</html>

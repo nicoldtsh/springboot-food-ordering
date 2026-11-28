@@ -1,0 +1,139 @@
+@font-face {
+  font-family: "DelaSukoGothicOne";
+  src: url("../DelaSukoGothicOne-R.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --color-bg: #faf9f6;
+  --color-surface: #ffffff;
+  --color-accent: #f96015;
+  --color-accent-dark: #b1440f;
+  --color-text: #303d46;
+  --color-muted: #59646b;
+  --color-placeholder: #808588;
+  --color-border: #eaeced;
+  --color-line: #bfc3c6;
+  --color-error: #d42518;
+  --color-disabled-bg: #eaeced;
+  --color-disabled-text: #bfc3c6;
+    --color-focus: #FFC926;
+
+  --space-page: 24px;
+  --space-nav-top: 64px;
+  --radius-control: 16px;
+  --form-max-width: 420px;
+  --font-body: "Noto Sans HK", sans-serif;
+  --font-display: "DelaSukoGothicOne", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  padding: 0 var(--space-page) 32px;
+
+  font-family: "Noto Sans HK", sans-serif;
+  font-weight: 500;
+
+}
+
+h1 {
+  margin: 0 0 16px;
+  color: var(--color-accent);
+  font-family: var(--font-display);
+  font-size: 1.875rem;
+  font-weight: 100;
+  line-height: 2.25rem;
+
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+}
+
+.gap-4 {
+  gap: 4px;
+}
+.gap-8 {
+  gap: 8px;
+}
+.gap-24 {
+  gap: 24px;
+}
+.gap-32 {
+  gap: 32px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* @media (min-width: 768px) {
+  :root {
+    --space-page: 48px;
+  }
+
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .login-main,
+  .nav,
+  .login-footer {
+    width: 100%;
+    max-width: var(--form-max-width);
+  }
+} */
+
+.body-lg-bold {
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+}
+
+.body-sm-md {
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  line-height: 1.4;
+}
+
+.caption {
+  font-weight: 700;
+  font-size: 0.875rem;
+  color: var(--color-text);
+  line-height: 1.4;
+  letter-spacing: 0.04em;
+}
+
+.disable {
+  color: var(--color-disabled-text);
+}
