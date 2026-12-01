@@ -182,7 +182,5 @@ mvn spring-boot:run
 ## Limitations & Future Work
 
 - Google OAuth is deferred (button visible but disabled).
-- Full production Stripe webhook handling can be expanded.
 - Image storage is local (consider object storage later).
 - Frontend is static HTML + JS, served separately via Live Server (not server-rendered).
-- No item update/delete or menu delete endpoints yet.
