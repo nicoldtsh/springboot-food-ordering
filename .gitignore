@@ -1,1 +1,8 @@
+# Maven build output
 target/
+
+# User-uploaded files
+uploads/
+
+# macOS system files
+.DS_Store
